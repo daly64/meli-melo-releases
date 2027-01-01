@@ -1,1 +1,1 @@
-tn.melimelo 3 1.2 20f5eab26b1a706f89927fa5824072b5f7cbca69fc5fc309d1129e962be8c309 1846154 meli-melo-1.2.apk
+tn.melimelo 4 1.3 2790dd77affb77b8722aead802b15e6232c17d4a26ca80368034cfab0a0ff2dc 1862538 meli-melo-1.3.apk
